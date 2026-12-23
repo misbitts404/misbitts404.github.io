@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mark Isbitts, healthcare product leader</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a healthcare technology product leader. Visitors read an introduction, career figures, product case studies, how AI was used in shipped products, a product philosophy, a career timeline, colleague recommendations, articles and contact details. Deep blue hero with an illustration of data sources flowing into an AI scoring engine; white sections below with coral accents. Similar to a resume site or product management portfolio.">
+<meta name="description" content="Mark Isbitts: healthcare technology product leader with 18+ years building, launching and managing payer and provider products, including AI products from 0 to 1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08131f);--ink:light-dark(#10213a,#e8eef7);--mute:light-dark(#4a5a70,#a8b6c8);
+--deep:#0b3a66;--deep2:#0f4a80;--sky:light-dark(#e6f1fc,#0f2236);--line:light-dark(#d5e1ee,#1f3550);
+--coral:#ff6b57;--coralink:light-dark(#c63c2a,#ff8a7a);--card:light-dark(#ffffff,#0d1c2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Sans",Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:600;max-width:22ch}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:18px;color:var(--mute);margin-top:14px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:9;background:#fff;color:#000;padding:8px 12px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:1px solid #ffffff1f}
+nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:0 max(5vw,16px);min-height:60px;flex-wrap:wrap}
+.brand{font:600 18px "Instrument Sans",sans-serif;text-decoration:none;margin-right:auto;padding:14px 0}
+.links{display:flex;gap:4px;overflow-x:auto}
+.links a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;white-space:nowrap;color:#d9e8f7}
+.links a:hover{background:#ffffff14;color:#fff}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--deep),#0a3159);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.who img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid #ffffff40}
+.who b{display:block;font:600 20px "Instrument Sans",sans-serif}
+.who span{color:#b9d3ee;font-size:15px}
+.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:600;max-width:14ch}
+.hero .intro{color:#d6e6f6;font-size:17.5px;margin:20px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.p{background:var(--coral);color:#1a0a06}
+.btn.p:hover{background:#ff8573}
+.btn.s{border:1.5px solid #ffffff66;color:#fff}
+.btn.s:hover{background:#ffffff14}
+.now{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#ffffff26;border-radius:14px;overflow:hidden;margin-top:30px}
+.now div{background:#0d4275;padding:16px 18px}
+.now h3{font-size:15px;color:#ffb3a8;margin-bottom:6px;font-weight:600}
+.now p{font-size:14.5px;line-height:1.5;color:#e1edf8;margin:0}
+.art svg{width:100%;height:auto;display:block}
+
+/* figures */
+.figs{background:var(--deep2);color:#fff;padding-block:28px}
+.figs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
+.fig b{display:block;font:600 clamp(30px,3.4vw,42px)/1 "Instrument Sans",sans-serif;color:#fff}
+.fig span{display:block;font-size:14.5px;color:#c7dcf1;margin-top:8px;line-height:1.4}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px)}
+blockquote{margin:22px 0 0;padding:22px 24px;background:var(--sky);border-radius:14px;font:500 21px/1.4 "Instrument Sans",sans-serif}
+blockquote cite{display:block;font:14px Inter,sans-serif;color:var(--mute);margin-top:10px;font-style:normal}
+
+/* philosophy */
+.phil{background:var(--sky)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin-top:36px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.tile h3{margin-bottom:10px}
+.tile p{font-size:15.5px;color:var(--mute);margin:0}
+.tile a{color:var(--coralink);font-weight:600}
+
+/* case studies */
+.case{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:40px 0;border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0}
+.meta{font-size:15px;color:var(--mute)}
+.meta h3{font-size:24px;color:var(--ink);margin-bottom:12px}
+.meta dl{margin:16px 0 0;display:grid;gap:10px}
+.meta dt{font-weight:600;color:var(--ink);font-size:14px}
+.meta dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--sky);color:var(--ink);border:1px solid var(--line)}
+.chip.ai{background:#ff6b571f;border-color:#ff6b5766;color:var(--coralink)}
+.result{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 6px}
+.result div{flex:1 1 180px;border-radius:14px;padding:16px 18px;background:var(--deep);color:#fff}
+.result b{display:block;font:600 28px/1.05 "Instrument Sans",sans-serif;color:#ffb3a8}
+.result span{font-size:14px;color:#d6e6f6}
+ul.val{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px 24px;padding:0;margin:8px 0 18px;list-style:none}
+ul.val li{padding-left:22px;position:relative;font-size:15.5px}
+ul.val li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--coral)}
+
+/* AI */
+.ai{background:var(--deep);color:#fff}
+.ai .lede{color:#c7dcf1}
+.aiview{display:block;margin-top:22px;max-width:760px;padding:16px 20px;border-radius:14px;border:1.5px solid #ff6b5799;background:#ff6b5714;text-decoration:none;color:#e1edf8;font-size:16px}
+.aiview b{color:#fff}
+.aiview span{display:block;margin-top:6px;color:#ffb3a8;font-weight:600;font-size:15px}
+.aiview:hover{background:#ff6b5726}
+.airows{margin-top:36px;display:grid;gap:1px;background:#ffffff22;border-radius:16px;overflow:hidden}
+.airow{display:grid;grid-template-columns:minmax(0,190px) minmax(0,220px) minmax(0,1fr);gap:20px;padding:20px 22px;background:#0c4170}
+.airow h3{font-size:17px}
+.airow small{display:block;color:#a9c6e3;font-size:13.5px;margin-top:4px}
+.airow p{margin:0;font-size:15.5px;color:#e1edf8}
+.airow .chip{background:#ffffff14;border-color:#ffffff33;color:#fff}
+.built{margin-top:48px}
+.built .grid3{margin-top:18px}
+.built .tile{background:#0c4170;border-color:#ffffff26}
+.built .tile p{color:#d6e6f6}
+.built .tile h3{color:#fff}
+.show{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:clamp(20px,3vw,40px);align-items:start;margin:20px 0 0}
+.show img{display:block;width:100%;height:auto;border-radius:12px}
+.show .note{margin-top:14px;font-size:14px;color:#a9c6e3}
+.built .grid3{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+@media (max-width:900px){.show{grid-template-columns:minmax(0,1fr)}}
+
+/* timeline */
+.tl{margin-top:36px}
+.row{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.row b{display:block;font-weight:600}
+.row span{font-size:14.5px;color:var(--mute)}
+.track{position:relative;height:14px;background:var(--sky);border-radius:7px}
+.bar{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--deep2)}
+:root .bar{background:light-dark(#0f4a80,#4f8fd0)}
+.bar.x{background:var(--coral)}
+.axis{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;font-size:13px;color:var(--mute);padding-top:8px}
+.axis div{display:flex;justify-content:space-between}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:16px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:40px}
+
+/* recommendations */
+.recs{background:var(--sky)}
+.rec{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.rec blockquote{margin:0;padding:0;background:none;font:400 15.5px/1.6 Inter,sans-serif;color:var(--mute)}
+.rec blockquote b{font-weight:600;color:var(--ink)}
+.rec figcaption{display:flex;gap:14px;align-items:flex-start;font-size:14px;color:var(--mute);line-height:1.45;border-top:1px solid var(--line);padding-top:16px}
+.rec figcaption b{display:block;color:var(--ink);font-size:16px}
+.ini{flex:none;width:44px;height:44px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font:600 15px "Instrument Sans",sans-serif}
+.more{margin-top:22px}.more a{color:var(--coralink);font-weight:600}
+
+/* articles */
+.arts{background:var(--bg)}
+.post{display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:border-color .15s}
+.post:hover{border-color:var(--coral)}
+.post small{font-size:13.5px;color:var(--mute)}
+.post h3{font-size:19px;margin:0}
+.post p{flex:1}
+.post span{color:var(--coralink);font-weight:600;font-size:15px}
+
+/* contact */
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact .lede{color:#c7dcf1}
+.clinks{display:grid;gap:10px}
+.clinks a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:56px;padding:0 20px;border-radius:12px;background:#0f4a80;text-decoration:none;font-weight:600}
+.clinks a:hover{background:#155a99}
+.clinks a span{font-weight:400;color:#c7dcf1;font-size:14.5px;overflow-wrap:anywhere;text-align:right}
+footer{background:#07284a;color:#a9c6e3;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:900px){
+ .hero .wrap,.about .wrap,.case,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .airow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.airow p{grid-column:1/-1}
+ .row,.axis{grid-template-columns:minmax(0,1fr)}.axis>span{display:none}
+}
+@media (max-width:560px){.now{grid-template-columns:1fr}.airow{grid-template-columns:1fr}.links a{padding:10px 8px;font-size:14.5px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <nav aria-label="Main">
+  <a class="brand" href="#top">Mark Isbitts</a>
+  <div class="links">
+   <a href="#about">About</a>
+   <a href="#highlights">Highlights</a>
+   <a href="#ai">AI</a>
+   <a href="#experience">Experience</a>
+   <a href="#articles">Articles</a>
+   <a href="#contact">Contact</a>
+  </div>
+ </nav>
+</header>
+
+<main id="main">
+<section class="hero band" id="top">
+ <div class="wrap">
+  <div>
+   <div class="who">
+    <img src="assets/mark-isbitts-headshot.jpg" alt="Mark Isbitts" width="112" height="112">
+    <div><b>Mark Isbitts</b><span>Healthcare technology product leader · Atlanta, GA</span></div>
+   </div>
+   <h1>Product leader, innovator and relationship builder.</h1>
+   <p class="intro">Product player-coach with more than 18 years of healthcare technology product leadership in product strategy, product management, market discovery, user experience, AI productization and usage, new product build and GTM, sales readiness and marketing. I build cross-functional relationships at all organizational levels to ensure alignment and shared goals.</p>
+   <div class="btns">
+    <a class="btn p" href="#highlights">Career highlights</a>
+    <a class="btn s" href="#experience">Resume</a>
+    <a class="btn s" href="#contact">Get in touch</a>
+   </div>
+   <div class="now">
+    <div><h3>What I'm doing now</h3><p>I work with start-up and early-stage healthcare technology companies to determine market fit, create a structured product environment that is scalable, and focus on market differentiation.</p></div>
+    <div><h3>What I'm looking for</h3><p>A product leadership opportunity in healthcare technology where my 18+ years of experience help the organization and its customers achieve their goals.</p></div>
+   </div>
+  </div>
+
+  <div class="art" aria-hidden="true">
+   <svg viewBox="0 0 560 470" role="img">
+    <defs>
+     <linearGradient id="core" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a78"/><stop offset="1" stop-color="#e5503c"/></linearGradient>
+     <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f2fb"/></linearGradient>
+     <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b57" stop-opacity=".35"/><stop offset="1" stop-color="#ff6b57" stop-opacity="0"/></linearGradient>
+    </defs>
+    <circle cx="250" cy="235" r="210" fill="#ffffff08"/>
+    <circle cx="250" cy="235" r="150" fill="#ffffff08"/>
+    <g fill="none" stroke="#8fc2ef" stroke-width="2" stroke-opacity=".55">
+     <path d="M118 52 C190 52 190 205 214 222"/>
+     <path d="M118 118 C180 118 185 214 212 228"/>
+     <path d="M118 184 C170 184 180 228 210 233"/>
+     <path d="M118 286 C170 286 180 242 210 238"/>
+     <path d="M118 352 C180 352 185 256 212 243"/>
+     <path d="M118 418 C190 418 190 265 214 249"/>
+     <path d="M290 235 C315 235 312 180 330 170" stroke="#ff8a78" stroke-opacity=".9" stroke-width="3"/>
+    </g>
+    <g font-family="Inter,sans-serif" font-size="14" font-weight="600">
+     <g fill="#11497f" stroke="#ffffff30"><rect x="8" y="34" width="110" height="36" rx="18"/><rect x="8" y="100" width="110" height="36" rx="18"/><rect x="8" y="166" width="110" height="36" rx="18"/><rect x="8" y="268" width="110" height="36" rx="18"/><rect x="8" y="334" width="110" height="36" rx="18"/><rect x="8" y="400" width="110" height="36" rx="18"/></g>
+     <g fill="#e4f0fb" text-anchor="middle"><text x="63" y="57">Claims</text><text x="63" y="123">Providers</text><text x="63" y="189">Members</text><text x="63" y="291">Investigations</text><text x="63" y="357">Geography</text><text x="63" y="423">SDOH</text></g>
+    </g>
+    <ellipse cx="252" cy="282" rx="44" ry="8" fill="#00000030"/>
+    <circle cx="250" cy="235" r="42" fill="url(#core)"/>
+    <path d="M222 214 a42 42 0 0 1 40 -20" stroke="#ffffff90" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="250" y="232" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="15" font-weight="700" fill="#2a0a05">AI</text>
+    <text x="250" y="249" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#2a0a05">scoring</text>
+    <rect x="336" y="96" width="216" height="268" rx="16" fill="#00000030" transform="translate(6 8)"/>
+    <rect x="330" y="92" width="216" height="268" rx="16" fill="url(#scr)"/>
+    <rect x="330" y="92" width="216" height="40" rx="16" fill="#dbe8f6"/>
+    <rect x="330" y="116" width="216" height="16" fill="#dbe8f6"/>
+    <circle cx="350" cy="112" r="5" fill="#ff6b57"/><circle cx="366" cy="112" r="5" fill="#9fb9d4"/><circle cx="382" cy="112" r="5" fill="#9fb9d4"/>
+    <text x="346" y="158" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#10213a">Provider risk trend</text>
+    <g stroke="#d5e1ee"><line x1="346" y1="190" x2="530" y2="190"/><line x1="346" y1="225" x2="530" y2="225"/><line x1="346" y1="260" x2="530" y2="260"/></g>
+    <path d="M346 262 L372 258 L398 262 L424 250 L450 246 L476 228 L502 206 L528 186 L528 270 L346 270Z" fill="url(#area)"/>
+    <path d="M346 262 L372 258 L398 262 L424 250 L450 246 L476 228 L502 206 L528 186" fill="none" stroke="#e5503c" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="502" cy="206" r="7" fill="#fff" stroke="#e5503c" stroke-width="3"/>
+    <rect x="378" y="198" width="88" height="24" rx="12" fill="#10213a"/>
+    <text x="422" y="214" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="600" fill="#fff">Emerging trend</text>
+    <g font-family="Inter,sans-serif" font-size="12" fill="#10213a">
+     <rect x="346" y="286" width="184" height="28" rx="8" fill="#e6f1fc"/><text x="356" y="304">Actionable leads</text><text x="520" y="304" text-anchor="end" font-weight="700" fill="#c63c2a">↑</text>
+     <rect x="346" y="320" width="184" height="28" rx="8" fill="#e6f1fc"/><text x="356" y="338">False positives</text><text x="520" y="338" text-anchor="end" font-weight="700" fill="#0f4a80">↓</text>
+    </g>
+    <text x="438" y="396" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#b9d3ee">Disparate data in, decisions out</text>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="figs" aria-label="Career figures">
+ <div class="wrap">
+  <div class="fig"><b>18+ yrs</b><span>healthcare technology product leadership</span></div>
+  <div class="fig"><b>12+</b><span>new products taken from zero to $5M–$100M in revenue</span></div>
+  <div class="fig"><b>$7M ARR</b><span>seven payer customers in 18 months on a new AI product</span></div>
+  <div class="fig"><b>3 wks → 1 hr</b><span>Medicaid state reporting time, after launch</span></div>
+  <div class="fig"><b>1 to 15</b><span>size of product teams I've led and mentored</span></div>
+ </div>
+</section>
+
+<section class="about band" id="about">
+ <div class="wrap">
+  <div>
+   <h2>Build products that matter, and the people who build them.</h2>
+   <blockquote>“My goal is simple: build products that matter, develop people who make a difference, and use technology to make complicated things work better.”<cite>Mark Isbitts</cite></blockquote>
+  </div>
+  <div>
+   <p>I believe great product management starts with curiosity, a willingness to challenge the status quo, and a genuine desire to discover and solve problems that matter. For me, there has always been something incredibly rewarding about taking a complex problem, understanding what customers really need, and bringing together the right people, ideas and technology to turn that need into a product that makes a difference.</p>
+   <p>Perhaps most importantly, I enjoy building teams and helping people grow. I believe the best product organizations are built around collaboration, curiosity, accountability and a shared sense of purpose. I get just as much satisfaction from mentoring and developing other product professionals as I do from bringing a new product to market.</p>
+   <p>I also believe product management is about much more than managing backlogs, writing requirements or delivering features. It's about understanding the market, listening to customers, asking the difficult questions, making informed decisions and, perhaps most importantly, having the discipline to focus on solving the right problems. Part of that is saying “No” or “Not now” when a request interferes with the goals and mission of the product, the portfolio and the company. It's about connecting strategy to execution and making sure we're building things that customers value.</p>
+   <p>Throughout my career, I've been fortunate to work where technology and healthcare meet, an industry that is both incredibly complex and still full of opportunities to make a meaningful impact. I'm passionate about improving the way healthcare works, whether that's helping providers spend less time on administrative challenges, helping payers and providers make better decisions, or using data and AI to make processes smarter, faster and more effective. Our healthcare system has plenty of problems, and I believe technology, applied thoughtfully, can be a big part of the solution.</p>
+  </div>
+ </div>
+</section>
+
+<section class="phil band" id="philosophy">
+ <div class="wrap">
+  <h2>Market-driven problem solving</h2>
+  <p class="lede">How I approach product management, from the first customer conversation to the release after launch.</p>
+  <div class="grid3">
+   <div class="tile"><h3>Market discovery and analysis</h3><p>Discovery is the core of understanding the problems customers and the market face, now and in the future. It's continuous, multi-channel outreach to the markets you serve, not a one-time project, so you focus on the most important problems for the many rather than a one-off for a single customer.</p></div>
+   <div class="tile"><h3>Product strategy and roadmaps</h3><p>Strategy starts with company goals and stays grounded in what customers need and what products can realistically deliver. Roadmaps work both ways: top down, aligning investments with company goals, and bottom up, tying product-level opportunities to the portfolio. The result is a connected, adaptable roadmap that delivers measurable value.</p></div>
+   <div class="tile"><h3>Cross-functional relationships</h3><p>Successful products come from many teams working toward a higher purpose. I work closely with Engineering, Data Science, Sales, Product Marketing, Services and others, so that information is current and accurate.</p></div>
+   <div class="tile"><h3>Artificial intelligence</h3><p>I have launched multiple products and features using generative, LLM, agentic and deep learning AI. I recently built internal tools with Claude and have a broad understanding of where AI adds value in healthcare. <a href="#ai">See AI in practice</a></p></div>
+   <div class="tile"><h3>Go-to-market</h3><p>GTM starts well before launch: understanding the market, validating needs, defining the value proposition, aligning internal teams. It doesn't end at launch either. Adoption, feedback, outcomes and continuous improvement are all part of it, and product management should play an active role across that whole lifecycle.</p></div>
+   <div class="tile"><h3>Mentorship</h3><p>I have led product teams from 1 to 15 people, including product managers, product owners, business analysts, Scrum masters and UI/UX designers.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="highlights">
+ <div class="wrap">
+  <h2>Career highlights</h2>
+  <p class="lede">Leadership, market focus and internal relationships, shown through three decisions that shaped products and teams.</p>
+
+  <article class="case">
+   <div class="meta">
+    <h3>Building a 0-to-1 AI product for fraud, waste and abuse</h3>
+    ClarisHealth · VP, Healthcare Analytics &amp; Payment Solutions · 2019–2022
+    <dl>
+     <dt>AI used</dt><dd><div class="chips"><span class="chip ai">Deep learning</span><span class="chip ai">Machine learning</span><span class="chip ai">Agentic</span><span class="chip">Analytics</span></div></dd>
+     <dt>Customers</dt><dd>Health plans, including a mid-size BlueCross BlueShield plan and a national Medicaid managed care payer as development partners</dd>
+    </dl>
+   </div>
+   <div>
+    <p>I was brought into ClarisHealth to create a new vertical for the company's payment integrity platform. As a sole contributor at first, I personally ran the market discovery, market fit and competitive assessments, and built relationships with our CTO, Engineering, Product Marketing and other teams to develop the TAM/SAM/SOM for the business case.</p>
+    <p>The solution helped healthcare FWA teams identify providers and trends by combining deep learning, machine learning, agentic models and analytics to dig deep, and wide, into disparate data: claims, provider, member, investigative, geographic, social determinants of health and more. It separated real trends from one-offs and surfaced emerging trends that were previously unrecognizable.</p>
+    <ul class="val">
+     <li>More actionable leads that convert to cases</li>
+     <li>Fewer false positives</li>
+     <li>Less time from identification to action</li>
+     <li>Acting as trends emerge, not in retrospect, to reduce exposure</li>
+     <li>Less effort on State and Federal regulatory reporting</li>
+     <li>Better internal communication</li>
+    </ul>
+    <p>Investigators from our two development partners shaped the workflow and interface design, which also let us build monthly and quarterly reporting to each State's custom requirements.</p>
+    <div class="result">
+     <div><b>7 payers</b><span>signed in the first 18 months</span></div>
+     <div><b>$7M ARR</b><span>annual recurring revenue</span></div>
+     <div><b>3 wks → 1 hr</b><span>State reporting for Medicaid managed care plans</span></div>
+    </div>
+   </div>
+  </article>
+
+  <article class="case">
+   <div class="meta">
+    <h3>Making the call on an LLM reporting feature</h3>
+    RLDatix · Head of Product, North American Risk &amp; Safety · 2024–2025
+    <dl>
+     <dt>AI used</dt><dd><div class="chips"><span class="chip ai">LLM</span><span class="chip ai">Generative AI</span><span class="chip">Power BI</span></div></dd>
+     <dt>Scope</dt><dd>Seven-product portfolio, 850 hospital customers moving from on-premises to cloud</dd>
+    </dl>
+   </div>
+   <div>
+    <p>I owned the innovation and product roadmap for a seven-product portfolio. Six months before I arrived, the company had launched a new cloud platform to migrate its 850 hospital customers off the legacy on-premises solution.</p>
+    <p>I joined mid-stream on a new LLM-based feature for the flagship product, with a dashboard and reporting component. Once it was ready for user testing, I opened it to two cloud early adopters in a test environment so my team could get quick, detailed feedback. Customers asked for enhanced reporting that would have required significant work, cost and integration with an outside vendor.</p>
+    <p>To make a data-driven decision, we ran a cost-benefit analysis. It showed we would need a separate Snowflake server and licensing fees that would not scale at the expected volume across all customers. Weighing effort against value and the existing roadmap, I decided it was not feasible. We met the customers' needs with our existing Power BI license combined with analytics instead.</p>
+    <p>I also led the development and launch of the company's first AI-based feature, using generative AI to cut customers' manual submission time.</p>
+    <div class="result">
+     <div><b>20+ → &lt;8 min</b><span>customer manual submission time with generative AI</span></div>
+     <div><b>$50M+</b><span>annual portfolio revenue across 800+ customers</span></div>
+    </div>
+   </div>
+  </article>
+
+  <article class="case">
+   <div class="meta">
+    <h3>Balancing legacy and innovation</h3>
+    Verscend (now Cotiviti) · VP, Payment Accuracy Products · 2017–2018
+    <dl>
+     <dt>Focus</dt><dd><div class="chips"><span class="chip">Backlog management</span><span class="chip">Portfolio integration</span><span class="chip">Prioritization</span></div></dd>
+    </dl>
+   </div>
+   <div>
+    <p>When I arrived at Verscend, the backlog held nearly 800 items dating back five years. I sat down with my team to comb through the list. We first removed anything three years or older, then assigned high-level categories, value and build estimates to every remaining item, and made further cuts until the backlog was a reasonable, realistic size.</p>
+    <p>That freed Product and Engineering to plan and execute on the work that mattered most. Alongside it, I created a combined solution vision, roadmap and integration strategy for disparate products, which led to the team's first combined release and a move toward a single, unified platform.</p>
+    <div class="result">
+     <div><b>~800</b><span>backlog items, five years deep, triaged to a realistic set</span></div>
+     <div><b>1st</b><span>combined release across the portfolio's product lines</span></div>
+    </div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section class="ai band" id="ai">
+ <div class="wrap">
+  <h2>AI in practice, in products and in how I lead</h2>
+  <p class="lede">I've put several kinds of AI into shipped healthcare products, and I use it every day in my own product work.</p>
+  <a class="aiview" href="https://www.linkedin.com/pulse/ai-distraction-why-healthcare-technology-needs-refocus-mark-isbitts-2g3pe/"><b>My view: AI is a means, not the product.</b> Start from the business problem and use AI to amplify the solution. <span>Read “The AI distraction” on LinkedIn</span></a>
+  <div class="airows">
+   <div class="airow"><div><h3>Generative AI feature</h3><small>RLDatix · 2024–2025</small></div><div class="chips"><span class="chip">Generative</span><span class="chip">LLM</span></div><p>Led the company's first AI-based feature: generative AI that cut hospital staff's manual submission from 20+ minutes to under eight.</p></div>
+   <div class="airow"><div><h3>FWA detection and reporting</h3><small>ClarisHealth · 2019–2022</small></div><div class="chips"><span class="chip">Deep learning</span><span class="chip">ML</span><span class="chip">Agentic</span></div><p>Took an automated fraud detection, reporting and case management product from idea to launch with a lean team of external data scientists, Engineering, a BA and a product owner.</p></div>
+   <div class="airow"><div><h3>Predictive pre-payment FWA</h3><small>LexisNexis Risk Solutions · 2013–2017</small></div><div class="chips"><span class="chip">Language model</span><span class="chip">Predictive</span></div><p>Volunteered to lead the company's first productization of its internal language model, from concept to launch. Three large payers became early adopters in the first year, beating revenue targets.</p></div>
+   <div class="airow"><div><h3>AI-assisted product operations</h3><small>Fractional product leader · 2025–now</small></div><div class="chips"><span class="chip">Claude</span><span class="chip">Generative</span></div><p>Build tools with AI that give early-stage teams the product structure they lack, from feature intake to messaging.</p></div>
+  </div>
+
+  <div class="built">
+   <h3 style="font-size:24px">Built with Claude</h3>
+   <figure class="tile show">
+    <figcaption><h3>Feature idea scoring tool</h3><p>A client had no way to capture, evaluate, prioritize or track feature ideas. Built with Claude, this tool scores every suggestion against nine weighted criteria, turning a scattered wish list into a ranked backlog.</p><p class="note">Shown with sample data.</p></figcaption>
+    <picture><source media="(max-width:560px)" srcset="assets/innovation-tracker-phone.png" width="800" height="1791"><img src="assets/innovation-tracker.png" width="1960" height="1948" loading="lazy" alt="Innovation Tracker screen: six feature ideas ranked by score, with the top idea opened to show its points for each of nine criteria"></picture>
+   </figure>
+   <div class="grid3">
+    <div class="tile"><h3>Messaging and positioning platform</h3><p>A structured platform that lets a founder and staff communicate value and differentiation clearly and uniformly, in a standardized way.</p></div>
+    <div class="tile"><h3>This website</h3><p>Designed and built with Claude from my own outline and resume: an example of using AI to move from idea to shipped product quickly, with my judgment on every word.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="experience">
+ <div class="wrap">
+  <h2>Two decades in payer and provider technology</h2>
+  <p class="lede">Roles across payment integrity, analytics, risk and safety, and benefits administration.</p>
+  <div class="tl">
+   <div class="row"><div><b>Fractional Product Leader</b><span>Owner · Atlanta, GA · 2025–present</span></div><div class="track"><div class="bar x" style="left:93.5%;width:6.5%"></div></div></div>
+   <div class="row"><div><b>RLDatix</b><span>Head of Product, Hospital Risk &amp; Safety · 2024–2025</span></div><div class="track"><div class="bar x" style="left:87%;width:6.2%"></div></div></div>
+   <div class="row"><div><b>NASCO</b><span>Director, Product Strategy · 2022–2023</span></div><div class="track"><div class="bar" style="left:80.1%;width:6.9%"></div></div></div>
+   <div class="row"><div><b>ClarisHealth</b><span>VP, Healthcare Analytics &amp; Payment Solutions · 2019–2022</span></div><div class="track"><div class="bar x" style="left:66.3%;width:13.8%"></div></div></div>
+   <div class="row"><div><b>Contract product consultant</b><span>Start-up and mid-stage health tech · 2018–2019</span></div><div class="track"><div class="bar" style="left:63.4%;width:2.9%"></div></div></div>
+   <div class="row"><div><b>Verscend (now Cotiviti)</b><span>VP, Payment Accuracy Products · 2017–2018</span></div><div class="track"><div class="bar" style="left:58%;width:5.1%"></div></div></div>
+   <div class="row"><div><b>LexisNexis Risk Solutions</b><span>Senior Director, Market Planning · 2013–2017</span></div><div class="track"><div class="bar x" style="left:42%;width:15.9%"></div></div></div>
+   <div class="row"><div><b>HMS (now Gainwell)</b><span>Sr. Director, Data &amp; Analytics Products · 2012–2013</span></div><div class="track"><div class="bar" style="left:35.5%;width:6.1%"></div></div></div>
+   <div class="row"><div><b>Emdeon (now Optum)</b><span>Director, Product Management · 2009–2012</span></div><div class="track"><div class="bar x" style="left:22.1%;width:13.4%"></div></div></div>
+   <div class="row"><div><b>McKesson Health Solutions</b><span>Sr. Manager, Payment Integrity · 2004–2009</span></div><div class="track"><div class="bar x" style="left:.7%;width:21.3%"></div></div></div>
+   <div class="axis"><span></span><div><span>2004</span><span>2010</span><span>2016</span><span>2022</span><span>Now</span></div></div>
+   <div class="key"><span><i style="background:var(--coral)"></i>Roles with AI products</span><span><i style="background:light-dark(#0f4a80,#4f8fd0)"></i>Other roles</span></div>
+  </div>
+
+  <div class="cols">
+   <div class="tile"><h3>More at NASCO</h3><p>Built continuous market discovery and customer advisory sessions for a BlueCross BlueShield-owned payment integrity vendor, and wrote executive business cases for over $20 million in modernization investment, with a 90% approval rate.</p></div>
+   <div class="tile"><h3>Markets served</h3><p>Health plans and payers, including BlueCross BlueShield plans and Medicaid managed care; hospitals and health systems across inpatient, outpatient and post-acute care; payment integrity, FWA, risk and safety, and benefits administration.</p></div>
+   <div class="tile"><h3>Education</h3><p>MS, Healthcare Administration and Management, Mercer University<br>BS, History, University of Michigan<br>Pragmatic Institute Certified Product Manager</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band recs" id="recommendations">
+ <div class="wrap">
+  <h2>What colleagues say</h2>
+  <p class="lede">From people who built and launched products with me at Verscend, IntelliClaim/McKesson and Emdeon.</p>
+  <div class="grid3">
+   <figure class="rec">
+    <blockquote><b>“Mark has a relentless focus on the market and leads everything back to solving the problems that are most important to customers.</b> His approach always drives toward strategic themes, allowing him to never lose the end in the means. He is a true Lean-Agile leader who empowers his team by decentralizing decisions where possible, allowing them to rapidly adapt to change; and he unlocks intrinsic motivation by promoting innovation from all sources. Mark has been an important partner in efforts to break down silos and establish a culture of open collaboration and customer-driven accountability. I would welcome the opportunity to work with Mark again, and I am happy to recommend him to any organization looking for a leader who has courage, candor, commitment, and competence.”</blockquote>
+    <figcaption><span class="ini">JU</span><span><b>Josh Uda</b>VP, Enterprise Technology Strategy, Cotiviti (formerly Verscend). Teamed with Mark on product innovation, 2017–2018</span></figcaption>
+   </figure>
+   <figure class="rec">
+    <blockquote>“I worked with Mark at IntelliClaim and McKesson, where we both had roles in envisioning solutions to business problems, guiding the development of new technologies to a fully operational status and finally bringing them to the healthcare market. Mark had a great ability to develop and maintain strong relationships with clients, gaining their trust and confidence as we introduced new solutions to their business problems. <b>Mark embodies a combination of operational awareness and market-facing presence that is uncommon in the business world.</b>”</blockquote>
+    <figcaption><span class="ini">BF</span><span><b>Bill Frank</b>Formerly VP, Client Services, IntelliClaim/McKesson, and Senior Business Solutions Consultant, LexisNexis. Worked closely with Mark on new product launches and RFPs</span></figcaption>
+   </figure>
+   <figure class="rec">
+    <blockquote>“Working directly with Mark Isbitts, I rely on his expertise and judgment on a regular basis. <b>Mark's expertise in the Program/Payment Integrity space is unparalleled.</b> He has a great attention to detail and is tenacious yet relaxed in pursuit of detail. Mark has an amazing network and a knack for drilling into the key of any question. Mark will be an asset to any organization.”</blockquote>
+    <figcaption><span class="ini">JR</span><span><b>Jay Ratcliffe</b>Formerly Senior Director, Payment Integrity, Emdeon. Mark's peer</span></figcaption>
+   </figure>
+  </div>
+  <p class="more"><a href="https://www.linkedin.com/in/mark-isbitts/details/recommendations/">See all recommendations on LinkedIn</a></p>
+ </div>
+</section>
+
+<section class="band arts" id="articles">
+ <div class="wrap">
+  <h2>Articles and thought leadership</h2>
+  <p class="lede">What I write about on LinkedIn: market discovery, roadmaps, product organizations, and putting AI in its proper place in healthcare technology.</p>
+  <div class="grid3">
+   <a class="tile post" href="https://www.linkedin.com/pulse/most-important-product-process-you-probably-arent-market-mark-isbitts-9gxre/"><small>Aug 2026 · 9 min read</small><h3>The most important product process you probably aren't measuring: continuous market discovery</h3><p>Building faster, even with AI, doesn't help if you're building the wrong thing. Why discovery belongs to Product, and the practices that keep roadmaps from being shaped by one customer or one opinion.</p><span>Read on LinkedIn</span></a>
+   <a class="tile post" href="https://www.linkedin.com/pulse/from-services-scalable-products-how-payment-integrity-mark-isbitts-ajmde/"><small>Apr 2026 · 6 min read</small><h3>From services to scalable products: how payment integrity vendors can productize for the payer market</h3><p>Most payment integrity vendors are still services firms. How packaging repeatable expertise into configurable products gives payers faster implementations and vendors recurring revenue.</p><span>Read on LinkedIn</span></a>
+   <a class="tile post" href="https://www.linkedin.com/pulse/why-product-roadmaps-break-how-fix-them-mark-isbitts-bdble/"><small>Dec 2025 · 4 min read</small><h3>Why product roadmaps break, and how to fix them</h3><p>Roadmaps fail for structural reasons: no clear decision-maker, emergencies and pet projects, no defined direction. The fix is one accountable owner, a real prioritization framework and open trade-offs.</p><span>Read on LinkedIn</span></a>
+   <a class="tile post" href="https://www.linkedin.com/pulse/ai-distraction-why-healthcare-technology-needs-refocus-mark-isbitts-2g3pe/"><small>Sep 2025 · 3 min read</small><h3>The AI distraction: why healthcare technology needs to refocus</h3><p>AI is a means, not the product. Start from the business problem, such as benefit design or fraud and waste, and use AI as one tool that amplifies the solution.</p><span>Read on LinkedIn</span></a>
+   <a class="tile post" href="https://www.linkedin.com/pulse/5-signs-your-product-organization-failing-you-mark-isbitts/"><small>Mar 2019 · 4 min read</small><h3>5 signs that your product organization is failing you</h3><p>Ownerless roadmaps, product reporting too low, chronic release delays, sales-only GTM and ideas that never get vetted. A self-scoring checklist for leaders.</p><span>Read on LinkedIn</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="contact band" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Let's talk about your product.</h2>
+   <p class="lede">I'm open to product leadership roles in healthcare technology, and always glad to compare notes on AI, payers, providers and building product teams.</p>
+  </div>
+  <div class="clinks">
+   <a href="mailto:mark.g.isbitts@gmail.com">Email <span>mark.g.isbitts@gmail.com</span></a>
+   <a href="https://www.linkedin.com/in/mark-isbitts">LinkedIn <span>linkedin.com/in/mark-isbitts</span></a>
+   <a href="https://github.com/misbitts404">GitHub <span>github.com/misbitts404</span></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Mark Isbitts · Healthcare product leader</span><span>Marietta, GA</span></div></footer>
+</body>
+</html>
